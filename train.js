@@ -28,7 +28,7 @@ function findMostFrequent(list) {
 }
 
 // Testing
-console.log(findMostFrequent(numbersList)); // 4
+console.log(findMostFrequent(numbersList)); // 9
 
 
 
